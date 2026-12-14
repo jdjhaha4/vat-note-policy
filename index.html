@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>부가세노트 개인정보처리방침</title>
+<style>
+  :root { --ink:#24231F; --muted:#706E67; --line:#E2E0D8; --accent:#2B4C9B; --bg:#F7F6F2; --card:#FFFFFF; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#F4F2EA; --muted:#B8B5AA; --line:#3C3A34; --accent:#B3C3E6; --bg:#171714; --card:#23221E; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font: 16px/1.7 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin-bottom: 28px; }
+  .summary ul { margin: 8px 0 0; padding-left: 20px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; display: block; overflow-x: auto; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--card); white-space: nowrap; }
+  a { color: var(--accent); }
+  ul, ol { padding-left: 22px; }
+</style>
+</head><body>
+<main>
+<h1>부가세노트 개인정보처리방침</h1>
+<div class="meta">시행일: 2026년 12월 14일 · 운영자: jjdev</div>
+<div class="summary"><strong>한눈에 보기</strong><ul>
+<li>부가세노트는 회원가입·로그인이 없고, 운영자 서버도 없습니다. 홈택스와 연결하지 않습니다.</li>
+<li>이용자가 입력한 사업장 정보(과세 유형·업종·개업일·직전 낸 부가세), 매출·매입 기록(날짜·금액·결제 수단·거래처·메모), 예정고지 금액, 직전 연도 공급가액은 <strong>사용자 기기 안에만</strong> 저장되며 운영자나 외부 서비스로 전송되지 않습니다.</li>
+<li>부가세 예상 계산, 신고 준비 요약 만들기, 알림 예약은 모두 기기 안에서 처리됩니다. 앱은 연락처·위치·사진·문자를 읽지 않습니다.</li>
+<li>세율·기준금액 같은 앱 설정값을 받아 오고 앱 이용 통계(어떤 기능을 썼는지만, 금액 등 입력한 내용 제외)를 보기 위해 Google Firebase를 사용합니다.</li>
+<li>무료 제공을 위해 홈·장부·세금·안내 화면에 Google AdMob 배너 광고를, 신고 준비 요약을 저장·공유한 뒤 하루 최대 1번 전면 광고를 표시하며, 이 과정에서 Google이 광고 ID 등 기기 정보를 수집할 수 있습니다. 매출·매입 입력 화면에는 광고를 넣지 않습니다.</li>
+<li>앱 오류를 고치기 위해 오류가 발생하면 Firebase Crashlytics로 오류 기록과 기기 정보를 보냅니다(입력한 정보 제외).</li>
+</ul></div>
+<p>jjdev(이하 "운영자")는 Android 앱 「부가세노트」(이하 "앱") 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 이 방침은 앱이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
+<h2>1. 운영자가 수집하는 개인정보</h2>
+<p>운영자는 이용자의 개인정보를 직접 수집하거나 서버에 저장하지 않습니다. 앱은 계정 없이 동작하며, 이용자가 입력한 정보는 운영자에게 전송되지 않습니다.</p>
+<h2>2. 기기 안에만 저장되는 정보</h2>
+<p>앱의 기능을 제공하기 위해 다음 정보가 이용자 기기의 앱 전용 저장공간에 저장됩니다. 모두 이용자가 직접 입력한 경우에만 저장됩니다.</p>
+<ul>
+<li>사업장 정보: 과세 유형(간이·일반), 업종, 개업일, 상호(선택), 직전에 낸 부가세</li>
+<li>매출 기록: 날짜, 금액(부가세 포함), 받은 방법(카드·배달앱 결제·현금영수증·현금·세금계산서), 거래처·메모(선택), 월 합계 여부</li>
+<li>매입 기록: 날짜, 금액, 증빙 종류(세금계산서·카드·현금영수증·증빙 없음), 거래처·메모(선택)</li>
+<li>세금 정보: 예정고지·예정부과로 낸 금액, 직전 연도 공급가액(일반과세자)</li>
+<li>설정: 알림 시각·미리 알림 켜짐 여부, 큰 글씨, 알림 권한을 물었는지 여부, 설치일과 마지막 전면 광고 시각, 최근에 받아 온 앱 설정값</li>
+</ul>
+<p>앱은 주민등록번호, 사업자등록번호, 홈택스 아이디·비밀번호, 공동인증서, 카드번호, 계좌번호를 요구하지 않습니다. 저장된 정보는 앱을 삭제하거나 앱 데이터를 지우면 함께 삭제되며, 이용자는 앱 안에서 언제든 수정·삭제할 수 있습니다(설정 → 모든 기록 지우고 처음부터).</p>
+<h2>3. 외부 서비스로 전송되는 정보</h2>
+<table><tr><th>서비스</th><th>전송되는 정보</th><th>목적</th><th>시점</th></tr>
+<tr><td>Google AdMob(Google LLC)</td><td>광고 ID, 기기 모델·OS 버전, IP 주소, 앱 정보, 광고 노출·클릭 기록 등</td><td>광고 표시, 광고 성과 측정, 부정 클릭 방지</td><td>홈·장부·세금·안내 화면의 배너, 신고 준비 요약을 저장·공유한 뒤의 전면 광고(하루 최대 1번, 설치 3일 뒤부터)</td></tr>
+<tr><td>Firebase Remote Config(Google LLC)</td><td>Firebase 설치 ID, 앱 버전, 기기 OS·언어 설정, IP 주소 (입력한 정보는 전송되지 않음)</td><td>업종별 부가가치율·기준금액·카드 매출 공제율·광고 표시 여부 등 앱 설정값 받아 오기</td><td>앱 실행 시 (최대 12시간에 한 번)</td></tr>
+<tr><td>Firebase Analytics(Google LLC)</td><td>앱 사용 이벤트 이름(시작하기, 매출·매입 기록 추가, 신고 준비 요약 열기, 안내 글 열기 등. 날짜·금액·거래처 같은 값은 보내지 않음), 과세 유형(간이·일반), Firebase 설치 ID, 기기 모델·OS 버전, 대략적인 지역</td><td>기능 개선과 이용 통계</td><td>앱 사용 중</td></tr>
+<tr><td>Firebase Crashlytics(Google LLC)</td><td>비정상 종료·오류 기록, 기기 모델·OS 버전, 앱 버전, Firebase 설치 ID (입력한 정보는 전송되지 않음)</td><td>앱 오류 파악 및 안정성 개선</td><td>앱에 오류가 발생했을 때</td></tr></table>
+<p>위 정보의 처리는 Google의 정책을 따릅니다: <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites">Google 파트너 사이트에서의 데이터 사용</a>, <a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호</a>.</p>
+<h2>4. 개인정보의 국외 이전</h2>
+<table><tr><th>이전받는 자</th><td>Google LLC (연락처: <a href="https://support.google.com/policies/contact/general_privacy_form">개인정보 문의 양식</a>)</td></tr>
+<tr><th>이전 국가</th><td>미국 등 Google이 데이터센터를 운영하는 국가</td></tr>
+<tr><th>이전 일시·방법</th><td>앱 사용 중 광고 표시·설정값 갱신·통계·오류 발생 시 네트워크를 통해 전송</td></tr>
+<tr><th>이전 항목</th><td>3항에 기재된 항목 (사업장 정보와 매출·매입 기록은 이전되지 않음)</td></tr>
+<tr><th>이용 목적</th><td>광고 제공 및 성과 측정, 설정값 갱신, 이용 통계, 앱 오류 분석</td></tr>
+<tr><th>보유·이용 기간</th><td>Google의 개인정보처리방침에 따름</td></tr></table>
+<p>국외 이전을 원하지 않으면 앱 사용을 중단하거나 아래 6항의 방법으로 광고 맞춤 설정을 끌 수 있습니다. 다만 광고는 앱 무료 제공에 필요하여 광고 자체를 끌 수는 없습니다.</p>
+<h2>5. 개인정보의 제3자 제공</h2>
+<p>운영자는 이용자의 개인정보를 보유하지 않으므로 제3자에게 제공하지 않습니다.</p>
+<h2>6. 광고 ID 및 맞춤 광고 설정</h2>
+<p>이용자는 기기 설정에서 광고 ID를 재설정하거나 삭제하여 맞춤 광고를 제한할 수 있습니다.</p>
+<ul><li>Android: 설정 → Google → 광고 (또는 설정 → 개인정보 보호 → 광고)에서 "광고 ID 재설정" 또는 "광고 ID 삭제"</li></ul>
+<p>유럽경제지역(EEA)·영국 등 관련 법령이 동의를 요구하는 지역에서는 앱 실행 시 Google의 동의 화면이 표시되며, 이용자는 맞춤 광고 동의 여부를 선택할 수 있습니다.</p>
+<h2>7. 공유, 복사, 파일 내보내기</h2>
+<ul><li>이용자가 신고 준비 요약에서 "이미지 저장"이나 "공유"를 누르면 요약 내용(매출·매입 합계와 예상 납부액)이 이용자가 선택한 앱이나 저장 위치로 전달됩니다. "복사"를 누르면 그 숫자가 기기 클립보드에 복사됩니다.</li>
+<li>이용자가 "백업 파일 만들기"를 누르면 2항의 정보가 담긴 파일이 만들어지고, 이용자가 선택한 앱이나 저장 위치로 전달됩니다. "백업에서 복원"은 이용자가 고른 파일만 읽습니다.</li></ul>
+<p>전달된 내용은 이용자가 선택한 앱·서비스의 정책에 따라 처리되며, 운영자는 그 내용에 접근하지 않습니다. 백업 파일에는 매출·매입 기록과 거래처 이름이 들어 있을 수 있으니 안전한 곳에 보관해 주세요.</p>
+<h2>8. 앱 권한</h2>
+<table><tr><th>권한</th><th>용도</th></tr>
+<tr><td>알림 표시</td><td>부가세 확정신고 7일 전·3일 전·당일, 예정고지 납부 3일 전·당일 알림 (설정 화면에서 미리 알림을 끌 수 있음)</td></tr>
+<tr><td>부팅 후 실행</td><td>기기를 다시 켠 뒤에도 예약한 알림을 유지</td></tr>
+<tr><td>인터넷, 네트워크 상태 확인</td><td>광고 표시, 앱 설정값 받아 오기, 통계·오류 기록 전송</td></tr>
+<tr><td>광고 ID(AD_ID), 광고 서비스(AdServices)</td><td>Google AdMob의 광고 표시·성과 측정 (6항의 방법으로 제한 가능)</td></tr>
+<tr><td>진동, 절전 모드 해제 방지, 포그라운드 서비스</td><td>알림 진동, Google 광고 SDK의 내부 동작용</td></tr></table>
+<p>앱은 연락처, 위치, 카메라, 마이크, 문자, 사진·저장소 접근 권한을 요청하지 않습니다. 백업 파일은 Android 기본 파일 선택 창을 통해 이용자가 고른 파일만 읽고 씁니다.</p>
+<h2>9. 개인정보의 파기</h2>
+<p>기기에 저장된 정보는 이용자가 앱에서 지우거나 앱을 삭제할 때 즉시 파기됩니다. 운영자는 별도로 보관하는 정보가 없습니다.</p>
+<h2>10. 정보주체의 권리</h2>
+<p>이용자는 앱 안에서 언제든 자신의 입력값을 조회·수정·삭제할 수 있고, 앱 삭제로 모든 데이터를 지울 수 있습니다. Google이 처리하는 정보에 대한 열람·삭제 요청은 Google에 직접 하실 수 있습니다. 그 밖의 문의는 아래 연락처로 보내 주세요.</p>
+<h2>11. 아동의 개인정보</h2>
+<p>앱은 만 14세 미만 아동을 이용 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+<h2>12. 안전성 확보 조치</h2>
+<p>앱 데이터는 Android의 앱 전용 저장공간에 저장되어 다른 앱이 접근할 수 없으며, 앱은 Android 자동 백업을 사용하지 않습니다. 기기 화면 잠금을 설정하면 더 안전하게 보호할 수 있습니다.</p>
+<h2>13. 세금 정보 안내</h2>
+<p>앱의 계산과 안내는 국가법령정보센터(law.go.kr)의 부가가치세법·같은 법 시행령·조세특례제한법 시행령과 국세청의 공개 자료를 바탕으로 한 참고값이며, 세무 자문이 아닙니다. 실제 납부세액은 홈택스 신고 내용, 의제매입세액 등 앱이 다루지 않는 공제, 가산세에 따라 달라질 수 있습니다. 앱은 국세청 등 정부 기관이 만든 앱이 아니며 이들과 관련이 없습니다. <strong>실제 신고는 홈택스·손택스 안내를 따르고, 판단이 어려우면 국세상담센터(126)나 세무사에게 확인</strong>하세요.</p>
+<h2>14. 개인정보 보호책임자 및 문의</h2>
+<table><tr><th>운영자</th><td>jjdev</td></tr><tr><th>이메일</th><td>jdjhaha1@gmail.com</td></tr></table>
+<p>개인정보 침해에 대한 신고나 상담은 아래 기관에 문의할 수 있습니다.</p>
+<ul><li>개인정보침해신고센터 (privacy.kisa.or.kr / 국번없이 118)</li><li>개인정보분쟁조정위원회 (www.kopico.go.kr / 1833-6972)</li></ul>
+<h2>15. 방침의 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다.</p>
+<p class="meta">공고일: 2026년 12월 14일 · 시행일: 2026년 12월 14일</p>
+</main>
+</body></html>
